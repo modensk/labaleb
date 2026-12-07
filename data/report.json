@@ -29,7 +29,7 @@
    },
    "teams_ok": 20,
    "players": 553,
-   "faces": 494
+   "faces": 495
   },
   "esp1": {
    "wiki": "La Liga",
@@ -177,7 +177,7 @@
    },
    "teams_ok": 18,
    "players": 527,
-   "faces": 121
+   "faces": 120
   },
   "ned1": {
    "wiki": "Eredivisie",
@@ -241,7 +241,7 @@
    },
    "teams_ok": 24,
    "players": 674,
-   "faces": 465
+   "faces": 466
   },
   "bel1": {
    "wiki": "Belgian Pro League",
@@ -389,7 +389,7 @@
    },
    "teams_ok": 20,
    "players": 580,
-   "faces": 138
+   "faces": 139
   },
   "ger2": {
    "wiki": "2. Bundesliga",
@@ -405,7 +405,7 @@
     "SV Darmstadt 98": "ok:Current squad n=32",
     "Dynamo Dresden": "ok:Current squad n=28",
     "SpVgg Greuther Fürth": "ok:Current squad n=28",
-    "Hannover 96": "ok:Current squad n=31",
+    "Hannover 96": "ok:Current squad n=32",
     "1. FC Heidenheim": "ok:Current squad n=26",
     "1. FC Kaiserslautern": "ok:Current squad n=29",
     "Karlsruher SC": "ok:Current squad n=26",
@@ -417,7 +417,7 @@
     "VfL Wolfsburg": "ok:Current squad n=29"
    },
    "teams_ok": 18,
-   "players": 511,
+   "players": 512,
    "faces": 182
   },
   "fra2": {
@@ -440,14 +440,14 @@
     "FC Nantes": "ok:Current squad n=27",
     "Pau FC": "ok:Players n=26",
     "Red Star FC": "ok:Current squad n=25",
-    "Stade de Reims": "ok:Current squad n=28",
+    "Stade de Reims": "ok:Current squad n=30",
     "Rodez AF": "ok:Current squad n=25",
     "AS Saint-Étienne": "ok:Current squad n=25",
     "FC Sochaux-Montbéliard": "ok:Current squad n=29"
    },
    "teams_ok": 18,
-   "players": 492,
-   "faces": 134
+   "players": 494,
+   "faces": 133
   },
   "sco1": {
    "wiki": "Scottish Premiership",
@@ -486,14 +486,14 @@
     "FC Red Bull Salzburg": "ok:Current squad n=30",
     "SC Rheindorf Altach": "ok:Current squad n=26",
     "SV Ried": "ok:Current squad n=31",
-    "SK Sturm Graz": "ok:Current squad n=27",
+    "SK Sturm Graz": "ok:Current squad n=28",
     "TSV Hartberg": "ok:Current squad n=29",
     "Wolfsberger AC": "ok:Current squad n=27",
     "WSG Tirol": "ok:Current squad n=26"
    },
    "teams_ok": 12,
-   "players": 332,
-   "faces": 155
+   "players": 333,
+   "faces": 156
   },
   "sui1": {
    "wiki": "Swiss Super League",
@@ -549,13 +549,13 @@
    "teams": {
     "AEK Athens F.C.": "ok:Current squad n=28",
     "A.E. Kifisia F.C.": "ok:Current squad n=34",
-    "Aris Thessaloniki F.C.": "ok:Current squad n=32",
+    "Aris Thessaloniki F.C.": "ok:Current squad n=33",
     "Asteras Tripolis F.C.": "ok:Current squad n=31",
     "Atromitos F.C.": "ok:Current squad n=30",
     "Iraklis F.C. (Thessaloniki)": "ok:Current squad n=30",
     "Kalamata F.C.": "ok:Current squad n=33",
     "Levadiakos F.C.": "ok:Current squad n=32",
-    "OFI Crete F.C.": "ok:Current squad n=31",
+    "OFI Crete F.C.": "ok:Current squad n=36",
     "Olympiacos F.C.": "ok:Current squad n=29",
     "Panathinaikos F.C.": "ok:Current squad n=29",
     "Panetolikos F.C.": "ok:Current squad n=30",
@@ -563,8 +563,8 @@
     "Volos F.C.": "ok:Current squad n=28"
    },
    "teams_ok": 14,
-   "players": 427,
-   "faces": 164
+   "players": 433,
+   "faces": 163
   },
   "cze1": {
    "wiki": "Czech First League",
@@ -589,7 +589,7 @@
    },
    "teams_ok": 14,
    "players": 404,
-   "faces": 102
+   "faces": 97
   },
   "nor1": {
    "wiki": "Eliteserien",
@@ -607,14 +607,14 @@
     "Molde FK": "ok:Current squad n=28",
     "Rosenborg BK": "ok:Current squad n=28",
     "Sandefjord Fotball": "ok:Current squad n=30",
-    "Sarpsborg 08 FF": "ok:Current squad n=24",
+    "Sarpsborg 08 FF": "ok:Current squad n=23",
     "IK Start": "ok:Current squad n=24",
     "Tromsø IL": "ok:Current squad n=27",
     "Viking FK": "ok:Current squad n=30",
     "Vålerenga Fotball": "ok:First-team squad n=27"
    },
    "teams_ok": 15,
-   "players": 413,
+   "players": 412,
    "faces": 101
   },
   "swe1": {
@@ -624,25 +624,25 @@
    "teams_found": 16,
    "teams": {
     "AIK Fotboll": "ok:First-team squad n=32",
-    "BK Häcken": "ok:First-team squad n=27",
+    "BK Häcken": "ok:First-team squad n=26",
     "Degerfors IF": "ok:Players n=23",
     "Djurgårdens IF Fotboll": "ok:First-team squad n=26",
     "GAIS": "ok:First-team squad n=27",
     "Halmstads BK": "ok:First-team squad n=24",
-    "Hammarby Fotboll": "ok:First-team squad n=24",
+    "Hammarby Fotboll": "ok:First-team squad n=22",
     "IF Brommapojkarna": "ok:First-team squad n=30",
     "IF Elfsborg": "ok:First-team squad n=25",
     "IFK Göteborg": "ok:First-team squad n=27",
     "IK Sirius Fotboll": "ok:Current squad n=24",
-    "Kalmar FF": "ok:Current squad n=25",
+    "Kalmar FF": "ok:Current squad n=30",
     "Malmö FF": "ok:Current squad n=33",
     "Mjällby AIF": "ok:First-team squad n=28",
     "Örgryte IS": "ok:First-team squad n=27",
     "Västerås SK Fotboll": "ok:Players n=28"
    },
    "teams_ok": 16,
-   "players": 430,
-   "faces": 97
+   "players": 432,
+   "faces": 95
   },
   "pol1": {
    "wiki": "Ekstraklasa",
@@ -752,14 +752,14 @@
    "teams_mode": "stadium",
    "teams_found": 16,
    "teams": {
-    "FC Argeș Pitești": "ok:First-team squad n=28",
+    "FC Argeș Pitești": "ok:First-team squad n=33",
     "FC Botoșani": "ok:First-team squad n=26",
     "CFR Cluj": "ok:Current first team squad n=32",
     "FC Corvinul Hunedoara": "ok:First team squad n=26",
     "FK Csíkszereda Miercurea Ciuc": "ok:First-team squad n=27",
     "FC Dinamo București": "ok:First-team squad n=27",
-    "FCV Farul Constanța": "ok:First-team squad n=33",
-    "FCSB": "ok:Current squad n=25",
+    "FCV Farul Constanța": "ok:First-team squad n=32",
+    "FCSB": "ok:Current squad n=24",
     "ASC Oțelul Galați": "ok:First team squad n=28",
     "FC Petrolul Ploiești": "ok:First-team squad n=25",
     "FC Rapid București": "ok:First-team squad n=36",
@@ -770,8 +770,8 @@
     "FC Voluntari": "ok:First-team squad n=26"
    },
    "teams_ok": 16,
-   "players": 451,
-   "faces": 113
+   "players": 454,
+   "faces": 112
   },
   "isr1": {
    "wiki": "Israeli Premier League",
@@ -789,13 +789,13 @@
     "Hapoel Tel Aviv F.C.": "ok:Current squad n=26",
     "Hapoel Ironi Kiryat Shmona F.C.": "ok:Current squad n=27",
     "Ironi Tiberias F.C.": "ok:Current Squad n=25",
-    "Maccabi Haifa F.C.": "ok:Current squad n=33",
+    "Maccabi Haifa F.C.": "ok:Current squad n=32",
     "Maccabi Netanya F.C.": "ok:Current squad n=29",
     "Maccabi Petah Tikva F.C.": "ok:Current squad n=26",
     "Maccabi Tel Aviv F.C.": "ok:First team n=28"
    },
    "teams_ok": 14,
-   "players": 379,
+   "players": 378,
    "faces": 89
   },
   "cyp1": {
@@ -833,26 +833,26 @@
     "Clube Atlético Mineiro": "ok:First team squad n=32",
     "Esporte Clube Bahia": "ok:First team n=29",
     "Botafogo FR": "ok:Current squad n=32",
-    "Associação Chapecoense de Futebol": "ok:Current squad n=34",
+    "Associação Chapecoense de Futebol": "ok:Current squad n=31",
     "SC Corinthians Paulista": "ok:First-team squad n=33",
     "Coritiba Foot Ball Club": "ok:First-team squad n=33",
-    "Cruzeiro EC": "ok:Current squad n=34",
+    "Cruzeiro EC": "ok:Current squad n=36",
     "CR Flamengo": "ok:First-team squad n=27",
     "Fluminense FC": "ok:Current squad n=30",
-    "Grêmio FBPA": "ok:First team squad n=34",
+    "Grêmio FBPA": "ok:First team squad n=30",
     "SC Internacional": "ok:First team n=27",
     "Mirassol Futebol Clube": "ok:Current squad n=32",
     "SE Palmeiras": "ok:First-team squad n=25",
-    "Red Bull Bragantino": "ok:Current squad n=32",
-    "Clube do Remo": "ok:First team squad n=30",
+    "Red Bull Bragantino": "ok:Current squad n=31",
+    "Clube do Remo": "ok:First team squad n=26",
     "Santos FC": "ok:Current squad n=37",
-    "São Paulo FC": "ok:First-team squad n=38",
+    "São Paulo FC": "ok:First-team squad n=39",
     "CR Vasco da Gama": "ok:First-team squad n=33",
-    "Esporte Clube Vitória": "ok:Current squad n=37"
+    "Esporte Clube Vitória": "ok:Current squad n=38"
    },
    "teams_ok": 20,
-   "players": 640,
-   "faces": 333
+   "players": 632,
+   "faces": 324
   },
   "arg1": {
    "wiki": "Argentine Primera División",
@@ -865,7 +865,7 @@
     "Atlético Tucumán": "ok:Current squad n=29",
     "Club Atlético Banfield": "ok:Current squad n=32",
     "Barracas Central": "ok:Current squad n=34",
-    "Club Atlético Belgrano": "ok:Current squad n=24",
+    "Club Atlético Belgrano": "ok:Current squad n=23",
     "Boca Juniors": "ok:Current squad n=29",
     "Central Córdoba de Santiago del Estero": "ok:Current squad n=29",
     "Defensa y Justicia": "ok:Current squad n=27",
@@ -892,8 +892,8 @@
     "Club Atlético Vélez Sarsfield": "ok:Current squad n=26"
    },
    "teams_ok": 30,
-   "players": 882,
-   "faces": 168
+   "players": 881,
+   "faces": 171
   },
   "usa1": {
    "wiki": "Major League Soccer",
@@ -934,7 +934,7 @@
    },
    "teams_ok": 29,
    "players": 839,
-   "faces": 552
+   "faces": 553
   },
   "mex1": {
    "wiki": "Liga MX",
@@ -948,12 +948,12 @@
     "Atlético San Luis": "ok:First-team squad n=25",
     "Cruz Azul": "ok:First-team squad n=29",
     "C.D. Guadalajara": "ok:First-team squad n=24",
-    "FC Juárez": "ok:First-team squad n=26",
+    "FC Juárez": "ok:First-team squad n=21",
     "Club León": "ok:First-team squad n=25",
     "C.F. Monterrey": "ok:First-team squad n=27",
     "Club Necaxa": "ok:First-team squad n=16",
     "C.F. Pachuca": "ok:First-team squad n=22",
-    "Club Puebla": "ok:First-team squad n=26",
+    "Club Puebla": "ok:First-team squad n=27",
     "Pumas UNAM": "ok:Current squad n=28",
     "Querétaro F.C.": "ok:First-team squad n=23",
     "Santos Laguna": "ok:First team n=25",
@@ -962,8 +962,8 @@
     "Toluca FC": "ok:First-team squad n=28"
    },
    "teams_ok": 18,
-   "players": 453,
-   "faces": 155
+   "players": 449,
+   "faces": 153
   },
   "bra2": {
    "wiki": "Campeonato Brasileiro Série B",
@@ -974,27 +974,27 @@
     "América Futebol Clube (MG)": "ok:Current squad n=30",
     "Athletic Club (MG)": "ok:Current squad n=35",
     "Atlético Clube Goianiense": "ok:First team squad n=39",
-    "Avaí FC": "ok:First team squad n=34",
-    "Botafogo Futebol Clube (SP)": "ok:Current squad n=26",
+    "Avaí FC": "ok:First team squad n=33",
+    "Botafogo Futebol Clube (SP)": "ok:Current squad n=27",
     "Ceará Sporting Club": "ok:First-team squad n=29",
     "Clube de Regatas Brasil": "ok:Current squad n=34",
     "Criciúma Esporte Clube": "ok:Current squad n=31",
     "Cuiabá Esporte Clube": "ok:First team squad n=29",
-    "Fortaleza Esporte Clube": "ok:Current squad n=35",
+    "Fortaleza Esporte Clube": "ok:Current squad n=34",
     "Goiás Esporte Clube": "ok:First team squad n=30",
     "Esporte Clube Juventude": "ok:Current squad n=36",
     "Londrina Esporte Clube": "ok:First team squad n=38",
     "Clube Náutico Capibaribe": "ok:Current squad n=31",
-    "Grêmio Novorizontino": "ok:Current squad n=36",
+    "Grêmio Novorizontino": "ok:Current squad n=35",
     "Operário Ferroviário Esporte Clube": "ok:Current squad n=31",
-    "Associação Atlética Ponte Preta": "ok:Current squad n=29",
-    "São Bernardo FC": "ok:Current squad n=35",
-    "Sport Club do Recife": "ok:First team n=29",
-    "Vila Nova Futebol Clube": "ok:Current squad n=31"
+    "Associação Atlética Ponte Preta": "ok:Current squad n=23",
+    "São Bernardo FC": "ok:Current squad n=34",
+    "Sport Club do Recife": "ok:First team n=28",
+    "Vila Nova Futebol Clube": "ok:Current squad n=30"
    },
    "teams_ok": 20,
-   "players": 647,
-   "faces": 147
+   "players": 636,
+   "faces": 146
   },
   "col1": {
    "wiki": "Categoría Primera A",
@@ -1115,7 +1115,7 @@
    "teams_found": 12,
    "teams": {
     "Club 2 de Mayo": "ok:Current squad n=30",
-    "Cerro Porteño": "ok:First team n=28",
+    "Cerro Porteño": "ok:First team n=35",
     "Club Guaraní": "ok:First-team squad n=28",
     "Club Libertad": "no-player-templates {\"tpl\": [[\"cite web\", 24], [\"flagicon\", 17], [\"left\", 4], [\"webarchive\", 2], [\"short description\", 1], [\"about\", 1], [\"expand spanish\", 1], [\"use dmy dates\", 1]], \"heads\": [\"History\", \"Rivalries\", \"Performance in CONMEBOL compet\", \"Honours\", \"Current squad\", \"Managerial history\", \"Basketball\", \"Honours\", \"References\", \"External links\"]} n=0",
     "Club Nacional": "ok:Current squad n=29",
@@ -1128,8 +1128,8 @@
     "Sportivo Trinidense": "ok:Current Squad n=32"
    },
    "teams_ok": 9,
-   "players": 270,
-   "faces": 32
+   "players": 277,
+   "faces": 34
   },
   "ksa1": {
    "wiki": "Saudi Pro League",
@@ -1138,27 +1138,27 @@
    "teams_found": 18,
    "teams": {
     "Abha Club": "ok:Current squad n=31",
-    "Al-Ahli Saudi FC": "ok:Players n=33",
+    "Al-Ahli Saudi FC": "ok:Players n=35",
     "Diriyah Club": "ok:Current squad n=30",
     "Al-Ettifaq Club": "ok:Players n=35",
-    "Al Faisaly FC": "ok:Current squad n=31",
+    "Al Faisaly FC": "ok:Current squad n=32",
     "Al Fateh SC": "ok:Players n=33",
-    "Al-Fayha Club": "ok:Players n=34",
+    "Al-Fayha Club": "ok:Players n=35",
     "Al-Hazem FC": "ok:Players n=33",
     "Al Hilal SFC": "ok:Players n=32",
-    "Al-Ittihad Club (Jeddah)": "ok:Players n=32",
+    "Al-Ittihad Club (Jeddah)": "ok:Players n=33",
     "Al-Khaleej FC": "ok:Players n=36",
-    "Al-Kholood Club": "ok:Players n=27",
+    "Al-Kholood Club": "ok:Players n=28",
     "Al-Nassr FC": "ok:Players n=36",
-    "Al Qadsiah FC": "ok:Players n=32",
-    "Al-Riyadh SC": "ok:Players n=31",
-    "Al Shabab Club": "ok:Players n=39",
+    "Al Qadsiah FC": "ok:Players n=34",
+    "Al-Riyadh SC": "ok:Players n=30",
+    "Al Shabab Club": "ok:Players n=40",
     "Al Taawoun FC": "ok:Players n=32",
     "Neom SC": "ok:Players n=29"
    },
    "teams_ok": 18,
-   "players": 586,
-   "faces": 169
+   "players": 594,
+   "faces": 168
   },
   "jpn1": {
    "wiki": "J1 League",
@@ -1199,20 +1199,20 @@
    "teams": {
     "FC Anyang": "ok:Current squad n=35",
     "Bucheon FC 1995": "ok:Current squad n=35",
-    "Daejeon Hana Citizen": "ok:Current squad n=36",
+    "Daejeon Hana Citizen": "ok:Current squad n=40",
     "Gangwon FC": "ok:Current squad n=49",
-    "Gimcheon Sangmu FC": "ok:Current squad n=41",
-    "Gwangju FC": "ok:Current squad n=37",
-    "Incheon United FC": "ok:Current squad n=33",
+    "Gimcheon Sangmu FC": "ok:Current squad n=35",
+    "Gwangju FC": "ok:Current squad n=38",
+    "Incheon United FC": "ok:Current squad n=34",
     "Jeju SK FC": "ok:Current squad n=29",
     "Jeonbuk Hyundai Motors": "ok:Current squad n=56",
     "Pohang Steelers": "ok:Current squad n=34",
     "FC Seoul": "ok:Current squad n=37",
-    "Ulsan HD FC": "ok:Current squad n=33"
+    "Ulsan HD FC": "ok:Current squad n=32"
    },
    "teams_ok": 12,
-   "players": 455,
-   "faces": 197
+   "players": 454,
+   "faces": 199
   },
   "chn1": {
    "wiki": "Chinese Super League",
@@ -1273,7 +1273,7 @@
     "Ajman Club": "ok:Players n=32",
     "Al Ain FC": "ok:Players n=32",
     "Al Dhafra FC": "ok:Players n=35",
-    "Al Jazira Club": "ok:Players n=32",
+    "Al Jazira Club": "ok:Players n=34",
     "Al-Nasr SC (Dubai)": "ok:Players n=37",
     "Al Wahda FC": "ok:Players n=29",
     "Al Wasl F.C.": "ok:Current squad n=40",
@@ -1286,8 +1286,8 @@
     "United FC (Dubai)": "ok:Current squad n=32"
    },
    "teams_ok": 14,
-   "players": 471,
-   "faces": 90
+   "players": 473,
+   "faces": 89
   },
   "aus1": {
    "wiki": "A-League Men",
@@ -1310,7 +1310,7 @@
    },
    "teams_ok": 12,
    "players": 331,
-   "faces": 114
+   "faces": 115
   },
   "egy1": {
    "wiki": "Egyptian Premier League",
@@ -1376,7 +1376,7 @@
    "teams_mode": "stadium",
    "teams_found": 17,
    "teams": {
-    "AmaZulu F.C.": "ok:Current squad n=38",
+    "AmaZulu F.C.": "ok:Current squad n=36",
     "Chippa United F.C.": "ok:Current squad n=32",
     "Durban City F.C. (2024)": "ok:Current squad n=28",
     "Lamontville Golden Arrows F.C.": "ok:First team squad n=33",
@@ -1384,7 +1384,7 @@
     "Kruger United F.C.": "no-player-templates {\"tpl\": [[\"cite web\", 11], [\"short description\", 1], [\"use dmy dates\", 1], [\"infobox football club\", 1], [\"reflist\", 1], [\"national first division\", 1], [\"southafrica-footyclub-stub\", 1]], \"heads\": [\"History\", \"Honours\", \"League record\", \"SAFA Second Division Mpumalang\", \"National First Division\", \"References\"]} n=0",
     "Mamelodi Sundowns F.C.": "ok:Current squad n=39",
     "Marumo Gallants F.C.": "no-player-templates {\"tpl\": [[\"cite web\", 72], [\"use dmy dates\", 1], [\"use south african english\", 1], [\"infobox football club\", 1], [\"reflist\", 1], [\"national first division\", 1]], \"heads\": [\"2021-2022 season\", \"Premiership\", \"Nedbank Cup\", \"CAF Confederation Cup\", \"2022-2023 season\", \"Early season struggles\", \"Appointment of Dylan Kerr\", \"CAF Confederation Cup success\", \"Detention of club officials in\", \"Unbeaten Premiership run\", \"Relegation to the National Fir\", \"Return to the Premiership\", \"Notable achievements\", \"League record\", \"Premiership\", \"National First Division\", \"Premiership\", \"References\"]} n=0",
-    "Milford F.C. (South Africa)": "no-player-templates {\"tpl\": [[\"cite web\", 16], [\"short description\", 1], [\"use dmy dates\", 1], [\"infobox football club\", 1], [\"reflist\", 1], [\"national first division\", 1], [\"southafrica-footyclub-stub\", 1]], \"heads\": [\"History\", \"2025–26 season\", \"Honours\", \"League record\", \"SAFA Second Division KwaZulu-N\", \"National First Division\", \"References\"]} n=0",
+    "Milford F.C. (South Africa)": "ok:Current squad n=31",
     "Orlando Pirates F.C.": "ok:First team squad n=40",
     "Polokwane City F.C.": "ok:Current squad n=32",
     "Richards Bay F.C.": "no-player-templates {\"tpl\": [[\"cite web\", 5], [\"use dmy dates\", 1], [\"use south african english\", 1], [\"infobox football club\", 1], [\"reflist\", 1], [\"national first division\", 1]], \"heads\": [\"History\", \"League record\", \"National First Division\", \"South African Premiership\", \"References\"]} n=0",
@@ -1394,16 +1394,16 @@
     "TS Galaxy F.C.": "ok:Current squad n=30",
     "Polokwane United F.C.": "fallback:Notable former players {\"blocks\": [[\"Notable former players\", 1]], \"heads\": [\"Balican Enterprise Centre\", \"Notable former players\", \"References\", \"External links\"]} n=1"
    },
-   "teams_ok": 11,
-   "players": 366,
+   "teams_ok": 12,
+   "players": 395,
    "faces": 16
   }
  },
  "errors": [],
- "generated": "2026-11-30T12:13Z",
+ "generated": "2026-12-07T15:02Z",
  "totals": {
   "leagues": 50,
   "teams": 848,
-  "players": 23807
+  "players": 23841
  }
 }
